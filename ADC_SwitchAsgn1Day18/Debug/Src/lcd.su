@@ -1,0 +1,5 @@
+../Inc/system_stm32f4xx.h:128:20:DelayMs	24	static
+../Src/lcd.c:17:6:LcdInit	8	static
+../Src/lcd.c:34:6:LcdWriteNibble	24	static
+../Src/lcd.c:43:6:LcdWriteByte	24	static
+../Src/lcd.c:50:6:LcdPuts	24	static

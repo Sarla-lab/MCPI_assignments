@@ -1,0 +1,5 @@
+../Src/uart.c:11:6:Uartinit	16	static
+../Src/uart.c:37:6:UartPutch	16	static
+../Src/uart.c:45:5:UartGetch	4	static
+../Src/uart.c:53:6:UartPuts	24	static
+../Src/uart.c:58:6:UartGets	24	static

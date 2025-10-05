@@ -1,0 +1,5 @@
+../Src/uart.c:13:6:UartInit	8
+../Src/uart.c:67:6:UartPutch	2
+../Src/uart.c:75:5:UartGetch	2
+../Src/uart.c:83:6:UartPuts	2
+../Src/uart.c:88:6:UartGets	2

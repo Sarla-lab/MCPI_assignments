@@ -1,0 +1,9 @@
+../Src/i2c.c:12:6:I2CInit	4	static
+../Src/i2c.c:31:6:I2CStart	4	static
+../Src/i2c.c:37:6:I2CRepeatStart	8	static
+../Src/i2c.c:41:6:I2CStop	4	static
+../Src/i2c.c:46:6:I2CSendSlaveAddr	16	static
+../Src/i2c.c:54:6:I2CSendData	16	static
+../Src/i2c.c:61:9:I2CRecvDataAck	4	static
+../Src/i2c.c:68:9:I2CRecvDataNAck	4	static
+../Src/i2c.c:75:6:I2CWrite	16	static
